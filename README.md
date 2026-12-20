@@ -1,44 +1,49 @@
+
 # Hi, I'm Piyush Gupta 👋
 
 ### Materials Engineering Student | Researcher | Aspiring Materials Scientist
 
-I am an Integrated M.Tech student in Materials Engineering at the **University of Hyderabad**, with a strong interest in advanced materials, alloy development, physical metallurgy and materials characterization.
+I am an Integrated M.Tech student in Materials Engineering at the **University of Hyderabad**, School of Engineering Sciences and Technology (SEST).
 
-I enjoy exploring the relationship between material composition, processing, microstructure and mechanical properties through experimental research.
+My research interests focus on advanced materials, alloy development, physical metallurgy, microstructural characterization and the relationship between microstructure and material properties.
+
+I am passionate about experimental research, materials characterization and understanding the structure–property relationships of engineering materials.
 
 ---
 
 ## 🎓 Education
 
 **University of Hyderabad (UoH)**  
-3rd yearIntegrated M.Tech in Materials Engineering  
+3rd Year Integrated M.Tech in Materials Engineering  
 School of Engineering Sciences and Technology (SEST)
 
 ---
 
 ## 🔬 Research Interests
 
-- High Entropy Alloys (HEAs)
-- Multi-Component and Advanced Steels
-- Alloy Design and Development
+- High Entropy Alloys and Multi-Component Alloys
+- Advanced Steels and Alloy Development
 - Physical and Mechanical Metallurgy
-- Corrosion and Wear Behaviour
 - Microstructural Characterization
-- Phase Transformation and Thermodynamics
+- Corrosion and Wear Behaviour
+- Electrochemical Testing
+- Structure–Property Relationships
+- Phase Transformations and Thermodynamics
 
 ---
 
 ## 🧪 Research Experience
 
-### Research Work – IIT (BHU), Varanasi
+### Research Internship – IIT (BHU), Varanasi
 *Advanced Materials and Alloy Development*
 
-- Worked on the synthesis and characterization of High Entropy Alloys.
+- Worked on the synthesis and characterization of advanced alloys.
 - Performed Vacuum Arc Melting (VAM) for alloy preparation.
 - Studied phase prediction using Thermo-Calc (CALPHAD).
 - Conducted X-ray Diffraction (XRD) analysis and phase identification.
 - Performed microstructural characterization using Optical Microscopy and SEM-EDS.
 - Worked on instrumented microindentation and mechanical property evaluation.
+- Gained experience in metallographic sample preparation and materials analysis.
 
 ### Industrial Internship – JSW Steel, Salem
 
@@ -53,7 +58,7 @@ Gained industrial exposure to integrated steel manufacturing processes, includin
 
 ---
 
-## 📊 Current Research Projects
+## 📊 Research Projects
 
 ### 1. Development of Multi-Component Steel
 
@@ -61,25 +66,41 @@ Gained industrial exposure to integrated steel manufacturing processes, includin
 - Experimental synthesis using Vacuum Arc Melting.
 - Phase identification and microstructural analysis.
 - Investigation of mechanical, corrosion and wear properties.
+- Exploring the relationship between alloy composition, microstructure and performance.
 
-### 2. Alloy Corrosion and Charactreization Property corelation Research
+### 2. Microstructure–Corrosion Property Correlation in Engineering Materials
+*Proposed Research Project – Future Research Direction*
 
-- Investigation of  alloy compositions.
-- Thermodynamic phase prediction using CALPHAD.
-- XRD analysis and microstructural characterization.
-- Study of composition–structure–property relationships.
+Planning a research study to investigate the relationship between microstructural characteristics, chemical composition and electrochemical corrosion behaviour of different engineering materials.
+
+**Planned Research Activities:**
+
+- Microstructural characterization of different material samples.
+- Optical Microscopy and SEM-EDS analysis.
+- Investigation of grain structure, phases and chemical composition.
+- Analysis and comparison of existing electrochemical corrosion test results.
+- Correlation of microstructural features and chemical composition with corrosion behaviour.
+- Understanding the influence of microstructure on corrosion resistance and material performance.
 
 ---
 
-## 🏆 Conference & Research Presentations
+## 🏛️ Conferences & Technical Workshops
 
 ### IIM ATM 2026 – International Conference
+*Indian Institute of Metals Annual Technical Meeting*
 
-Presented research work at the Indian Institute of Metals Annual Technical Meeting (IIM ATM 2026).
+- Attended the international conference on materials science and metallurgy.
+- Presented research work through a scientific poster presentation.
+- Conference theme: Advanced Materials and Processes (AMP).
+- Interacted with researchers, academicians and professionals in materials science and metallurgy.
 
-- Theme: Advanced Materials and Processes (AMP).
-- Research focus: Advanced materials and metallurgical processing.
-- Poster presentation and scientific discussions with researchers and professionals.
+### PRISM 2026 – University of Hyderabad
+*Precision in Research through Ion Beam Sample Preparation and Microscopy*
+
+- Participated in the technical workshop held on 26–27 November 2026.
+- Gained exposure to Focused Ion Beam–Scanning Electron Microscopy (FIB-SEM).
+- Learned about EBSD, FIB-based lamella preparation and Broad Ion Beam (BIB) milling.
+- Explored advanced sample preparation and microscopy techniques.
 
 ---
 
@@ -91,8 +112,6 @@ Presented research work at the Indian Institute of Metals Annual Technical Meeti
 - Optical Microscopy
 - Instrumented Microindentation
 - ImageJ
-- Nanoindentation
-  
 
 **Experimental Techniques**
 - Vacuum Arc Melting
@@ -110,7 +129,7 @@ Presented research work at the Indian Institute of Metals Annual Technical Meeti
 
 ---
 
-## 💡 Academic Projects & Achievements
+## 🏆 Academic Projects & Achievements
 
 - **Path Finder Blind Stick:** Assistive technology project for visually impaired individuals – Creative Innovation Award.
 - **Chalk Drop Project:** Secured Second Award.
@@ -118,29 +137,44 @@ Presented research work at the Indian Institute of Metals Annual Technical Meeti
 
 ---
 
-## 🌱 Currently Working On
+## 🤝 Professional Membership
+
+- Student Member, Indian Institute of Metals (IIM) – approximately 1.5 years.
+
+---
+
+## 🙌 Volunteering Experience
+
+- **NMDC Marathon:** Volunteered for three days, supporting sports event activities.
+- **Decathlon Sports Event:** Volunteered for two days, assisting in event coordination and activities.
+
+---
+
+## 🌱 Currently Exploring
 
 - Advanced alloy development and optimization.
-- Microstructural and mechanical characterization.
-- Corrosion and wear behaviour of multi-component alloys.
-- Exploring research opportunities in advanced materials and metallurgy.
+- Microstructural characterization of engineering materials.
+- Microstructure–corrosion property relationships.
+- Electrochemical behaviour of metallic materials.
+- Research opportunities in advanced materials and metallurgy.
 
 ---
 
 ## 🤝 Collaboration
 
-I am interested in collaborating with researchers, professors and students working in:
+Interested in connecting with researchers, professors, students and professionals working in:
 
+- Materials Science and Metallurgy
 - Advanced Materials
-- Metallurgy and Materials Science
 - High Entropy Alloys
-- Alloy Development
+- Corrosion Science
 - Materials Characterization
+- Alloy Development
 
 Feel free to connect and explore research collaborations!
 
 ---
 
 **Piyush Gupta**  
-Materials Engineering | Research & Development  
-University of Hyderabad
+Integrated M.Tech – Materials Engineering  
+University of Hyderabad | Research & Development
