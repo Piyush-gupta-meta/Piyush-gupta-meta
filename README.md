@@ -84,25 +84,37 @@ Planning a research study to investigate the relationship between microstructura
 
 ---
 
+
 ## 🏛️ Conferences & Technical Workshops
 
-### IIM ATM 2026 – International Conference
-*Indian Institute of Metals Annual Technical Meeting*
+### 1. IIM ATM 2026 – International Conference
+*Indian Institute of Metals – Annual Technical Meeting*
 
-- Attended the international conference on materials science and metallurgy.
-- Presented research work through a scientific poster presentation.
+**Research Poster Presentation**
+
+- Attended the IIM ATM 2026 International Conference.
+- Presented my research work through a scientific poster presentation.
+- **Poster Title:** Development and Characterization of a Multi-Component Steel with Balanced Properties.
+- **Abstract ID:** AMP_105.
 - Conference theme: Advanced Materials and Processes (AMP).
-- Interacted with researchers, academicians and professionals in materials science and metallurgy.
+- Interacted with researchers, academicians and professionals from the materials science and metallurgical engineering community.
 
-### PRISM 2026 – University of Hyderabad
+### 2. PRISM 2026 – University of Hyderabad
 *Precision in Research through Ion Beam Sample Preparation and Microscopy*
 
-- Participated in the technical workshop held on 26–27 November 2026.
-- Gained exposure to Focused Ion Beam–Scanning Electron Microscopy (FIB-SEM).
-- Learned about EBSD, FIB-based lamella preparation and Broad Ion Beam (BIB) milling.
-- Explored advanced sample preparation and microscopy techniques.
+**Technical Workshop | 26–27 November 2026**
 
----
+Participated in a two-day technical workshop focused on advanced microscopy and ion-beam-based sample preparation techniques.
+
+**Key Learnings and Hands-on Experience:**
+
+- **Nanos Tabletop SEM:** Hands-on experience with SEM operation, sample imaging and AI-assisted automatic focusing.
+- **Ion Milling:** Learned the working principles and applications of ion milling in advanced sample preparation.
+- **Dual-Beam FIB-SEM:** Understood the combined use of electron and ion beams for high-resolution imaging and precise material milling. Also gained hands-on experience operating the equipment.
+
+The workshop provided valuable practical exposure to advanced material characterization instruments and their applications in research.
+
+
 
 ## 🛠️ Technical Skills
 
